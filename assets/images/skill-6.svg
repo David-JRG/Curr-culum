@@ -1,0 +1,77 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="Icon">
+
+    <!-- Fondo glassmorphism -->
+    <g id="BG" filter="url(#filter0_b_121_2027)">
+      <rect width="72" height="72" rx="10" fill="url(#paint0_linear_121_2027)" fill-opacity="0.3"/>
+      <rect x="0.5" y="0.5" width="71" height="71" rx="9.5" stroke="url(#paint1_linear_121_2027)"/>
+    </g>
+
+    <!-- Google Ads -->
+    <g id="googleAds" transform="translate(8 8) scale(1.17)">
+
+      <!-- Pieza azul -->
+      <path
+        d="M31.871 37.75C33.666 40.859 37.718 41.894 40.75 40.129C43.853 38.323 44.924 34.359 43.129 31.25L30.129 9.25C28.334 6.141 24.294 5.106 21.25 6.871C18.144 8.672 17.076 12.641 18.871 15.75Z"
+        fill="url(#blueGradient)"
+      />
+
+      <!-- Pieza amarilla -->
+      <path
+        d="M30.129 15.75L18.871 9.25L5.871 31.25L17.129 37.75Z"
+        fill="url(#yellowGradient)"
+      />
+
+      <!-- Círculo verde -->
+      <circle
+        cx="11.5"
+        cy="34.5"
+        r="6.5"
+        fill="url(#greenGradient)"
+      />
+
+    </g>
+
+  </g>
+
+  <defs>
+
+    <!-- Blur fondo -->
+    <filter id="filter0_b_121_2027" x="-7" y="-7" width="86" height="86" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="3.5"/>
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_121_2027"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_121_2027" result="shape"/>
+    </filter>
+
+    <!-- Fondo glass -->
+    <linearGradient id="paint0_linear_121_2027" x1="36" y1="0" x2="36" y2="68.7059" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.47"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <linearGradient id="paint1_linear_121_2027" x1="36" y1="0" x2="36" y2="68.7059" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Azul Google Ads -->
+    <linearGradient id="blueGradient" x1="22" y1="6" x2="42" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#42A5F5"/>
+      <stop offset="1" stop-color="#1E88E5"/>
+    </linearGradient>
+
+    <!-- Amarillo Google Ads -->
+    <linearGradient id="yellowGradient" x1="6" y1="15" x2="30" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD54F"/>
+      <stop offset="1" stop-color="#FFC107"/>
+    </linearGradient>
+
+    <!-- Verde Google Ads -->
+    <radialGradient id="greenGradient" cx="50%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#66BB6A"/>
+      <stop offset="1" stop-color="#43A047"/>
+    </radialGradient>
+
+  </defs>
+</svg>

@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="es">
+  <!-- Begin Head -->
+  <head>
+    <!--=== Required meta tags ===-->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!--=== custom css ===-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.css" />
+    <link
+      rel="shortcut icon"
+      type="image/ico"
+      href="assets/images/favicon.png"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!--=== custom css ===-->
+
+    <title>Mi Trabajo | David Gómez</title>
+
+    <style>
+      html,
+      body {
+        width: 100%;
+        min-height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        background: linear-gradient(
+          90deg,
+          #101727 44.35%,
+          #0f192f 100.68%
+        ) !important;
+      }
+
+      body {
+        color: #ffffff;
+      }
+
+      .cv_main_wrapper {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        background: linear-gradient(
+          90deg,
+          #101727 44.35%,
+          #0f192f 100.68%
+        ) !important;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p,
+      a,
+      span,
+      li {
+        text-transform: none;
+      }
+
+      .cv_portfolio_wrapper {
+        padding-top: 80px;
+        padding-bottom: 80px;
+      }
+
+      .cv_portfolio_heading {
+        max-width: 900px;
+        margin: 0 auto 45px auto;
+        text-align: center;
+      }
+
+      .cv_portfolio_heading h2 {
+        color: #ffffff;
+        font-size: 42px;
+        font-weight: 700;
+        margin-bottom: 15px;
+      }
+
+      .cv_portfolio_heading p {
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 17px;
+        line-height: 1.7;
+        margin: 0;
+      }
+
+      .cv_port_tab {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-bottom: 45px;
+        padding: 0;
+      }
+
+      .cv_port_tab li {
+        list-style: none;
+      }
+
+      .cv_port_tab li a {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: 50px;
+        color: #ffffff;
+        text-decoration: none;
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        transition: all 0.3s ease;
+      }
+
+      .cv_port_tab li a:hover,
+      .cv_port_tab li a.active {
+        color: #101727;
+        background: var(--cv-primary-color);
+        border-color: var(--cv-primary-color);
+      }
+
+      .cv_tab_pane {
+        display: none;
+      }
+
+      .cv_tab_pane.active,
+      #tab-1 {
+        display: block;
+      }
+
+      .portfolio_projects_grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .portfolio_project_card {
+        position: relative;
+        display: block;
+        height: 100%;
+        overflow: hidden;
+        border-radius: 18px;
+        text-decoration: none;
+        color: inherit;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.09) 0%,
+          rgba(255, 255, 255, 0.03) 100%
+        );
+        border: 1px solid rgba(255, 255, 255, 0.11);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+        transition: transform 0.3s ease, border-color 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .portfolio_project_card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(255, 255, 255, 0.28);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .portfolio_project_img {
+        position: relative;
+        width: 100%;
+        height: 260px;
+        overflow: hidden;
+      }
+
+      .portfolio_project_img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.45s ease;
+      }
+
+      .portfolio_project_card:hover .portfolio_project_img img {
+        transform: scale(1.08);
+      }
+
+      .portfolio_project_img::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(16, 23, 39, 0.05) 0%,
+          rgba(16, 23, 39, 0.82) 100%
+        );
+      }
+
+      .portfolio_project_badge {
+        position: absolute;
+        left: 18px;
+        top: 18px;
+        z-index: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        border-radius: 50px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #101727;
+        background: var(--cv-primary-color);
+      }
+
+      .portfolio_project_content {
+        padding: 24px;
+      }
+
+      .portfolio_project_content h4 {
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 1.35;
+        margin-bottom: 12px;
+      }
+
+      .portfolio_project_content p {
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 16px;
+        line-height: 1.65;
+        margin-bottom: 18px;
+      }
+
+      .portfolio_project_meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .portfolio_project_meta span {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 14px;
+      }
+
+      .portfolio_project_meta img {
+        width: 15px;
+        height: 15px;
+      }
+
+      .portfolio_project_arrow {
+        color: var(--cv-primary-color);
+        font-weight: 700;
+      }
+
+      .cv_bottom_btn {
+        margin-top: 50px;
+        text-align: center;
+      }
+
+      .cv_header_social a:hover img,
+      .cv_logo a:hover img {
+        opacity: 0.85;
+      }
+
+      @media (max-width: 1199px) {
+        .portfolio_projects_grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 767px) {
+        .cv_portfolio_wrapper {
+          padding-top: 55px;
+          padding-bottom: 60px;
+        }
+
+        .cv_portfolio_heading h2 {
+          font-size: 32px;
+        }
+
+        .portfolio_projects_grid {
+          grid-template-columns: 1fr;
+          gap: 22px;
+        }
+
+        .portfolio_project_img {
+          height: 235px;
+        }
+
+        .portfolio_project_content {
+          padding: 20px;
+        }
+
+        .cv_port_tab li a {
+          padding: 10px 18px;
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="cv_main_wrapper">
+      <!-- Loader Start -->
+      <!-- <div class="loader">
+        <div class="spinner">
+          <img
+            src="assets/images/loader.gif"
+            alt="Cargando"
+            class="img-fluid"
+          />
+        </div>
+      </div> -->
+      <!-- Loader End -->
+
+      <!-- CSS PRELOADER PARA IMÁGENES -->
+      <!-- Page Preloader Start -->
+      <div id="pagePreloader" class="page_preloader">
+        <div class="page_preloader_content">
+          <div class="page_preloader_ring"></div>
+
+          <div class="page_preloader_logo">
+            <img src="assets/images/logo-d.png" alt="Logo David Gómez" />
+          </div>
+
+          <p>Cargando portafolio...</p>
+        </div>
+      </div>
+      <!-- Page Preloader End -->
+
+      <style>
+        body.is-loading {
+          overflow: hidden;
+        }
+
+        body.is-loading .cv_main_wrapper {
+          opacity: 0;
+          visibility: hidden;
+        }
+
+        body.page-loaded .cv_main_wrapper {
+          opacity: 1;
+          visibility: visible;
+          transition:
+            opacity 0.6s ease,
+            visibility 0.6s ease;
+        }
+
+        .page_preloader {
+          position: fixed;
+          inset: 0;
+          z-index: 999999;
+          width: 100%;
+          height: 100vh;
+          background: #000000;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition:
+            opacity 0.6s ease,
+            visibility 0.6s ease;
+        }
+
+        .page_preloader::before {
+          content: "";
+          position: absolute;
+          width: 420px;
+          height: 420px;
+          border-radius: 50%;
+          background: radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.13) 0%,
+            rgba(255, 255, 255, 0.04) 35%,
+            rgba(255, 255, 255, 0) 70%
+          );
+          animation: preloaderGlow 2s ease-in-out infinite;
+        }
+
+        .page_preloader.hide {
+          opacity: 0;
+          visibility: hidden;
+          pointer-events: none;
+        }
+
+        .page_preloader_content {
+          position: relative;
+          z-index: 2;
+          width: 190px;
+          height: 190px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+          animation: preloaderEntry 0.8s ease forwards;
+        }
+
+        .page_preloader_ring {
+          position: absolute;
+          width: 170px;
+          height: 170px;
+          border-radius: 50%;
+          border: 2px solid rgba(255, 255, 255, 0.12);
+          border-top-color: #ffffff;
+          border-right-color: rgba(255, 255, 255, 0.55);
+          animation: preloaderSpin 1s linear infinite;
+        }
+
+        .page_preloader_ring::before {
+          content: "";
+          position: absolute;
+          inset: 13px;
+          border-radius: 50%;
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          border-bottom-color: #ffffff;
+          animation: preloaderSpinReverse 1.4s linear infinite;
+        }
+
+        .page_preloader_logo {
+          width: 92px;
+          height: 92px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          animation: logoPulse 1.35s ease-in-out infinite;
+        }
+
+        .page_preloader_logo img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+          display: block;
+          filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.35));
+        }
+
+        .page_preloader_content p {
+          position: absolute;
+          bottom: -35px;
+          margin: 0;
+          color: rgba(255, 255, 255, 0.72);
+          font-size: 13px;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          white-space: nowrap;
+          animation: textBlink 1.4s ease-in-out infinite;
+        }
+
+        @keyframes preloaderSpin {
+          from {
+            transform: rotate(0deg);
+          }
+
+          to {
+            transform: rotate(360deg);
+          }
+        }
+
+        @keyframes preloaderSpinReverse {
+          from {
+            transform: rotate(360deg);
+          }
+
+          to {
+            transform: rotate(0deg);
+          }
+        }
+
+        @keyframes logoPulse {
+          0%,
+          100% {
+            transform: scale(1);
+            opacity: 0.86;
+          }
+
+          50% {
+            transform: scale(1.1);
+            opacity: 1;
+          }
+        }
+
+        @keyframes preloaderGlow {
+          0%,
+          100% {
+            transform: scale(0.9);
+            opacity: 0.55;
+          }
+
+          50% {
+            transform: scale(1.1);
+            opacity: 1;
+          }
+        }
+
+        @keyframes preloaderEntry {
+          from {
+            transform: translateY(18px) scale(0.92);
+            opacity: 0;
+          }
+
+          to {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+          }
+        }
+
+        @keyframes textBlink {
+          0%,
+          100% {
+            opacity: 0.45;
+          }
+
+          50% {
+            opacity: 1;
+          }
+        }
+      </style>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const preloader = document.getElementById("pagePreloader");
+
+          setTimeout(function () {
+            document.body.classList.remove("is-loading");
+            document.body.classList.add("page-loaded");
+
+            if (preloader) {
+              preloader.classList.add("hide");
+
+              setTimeout(function () {
+                preloader.remove();
+              }, 600);
+            }
+          }, 1000);
+        });
+      </script>
+
+      <!-- Bottom To Top Start -->
+      <div class="cv_top_icon">
+        <a id="button">
+          <img
+            src="assets/images/gototop.svg"
+            class="img-fluid"
+            alt="Volver arriba"
+          />
+        </a>
+      </div>
+      <!-- Bottom To Top End -->
+
+      <!-- Header Section Start -->
+      <div class="cv_header_wrapper">
+        <div class="cv_container container-fluid">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_navbar">
+                <div class="cv_logo">
+                  <a href="index.html">
+                    <img
+                      src="assets/images/logo.png"
+                      class="img-fluid"
+                      alt="Logo David Gómez"
+                    />
+                  </a>
+                </div>
+
+                <a href="javascript:void(0);" class="cv_toggle_btn">
+                  <svg class="ham hamRotate ham7" viewBox="0 0 100 100">
+                    <path
+                      class="line top"
+                      d="m 70,33 h -40 c 0,0 -6,1.368796 -6,8.5 0,7.131204 6,8.5013 6,8.5013 l 20,-0.0013"
+                    ></path>
+                    <path class="line middle" d="m 70,50 h -40"></path>
+                    <path
+                      class="line bottom"
+                      d="m 69.575405,67.073826 h -40 c -5.592752,0 -6.873604,-9.348582 1.371031,-9.348582 8.244634,0 19.053564,21.797129 19.053564,12.274756 l 0,-40"
+                    ></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Header Section End -->
+
+      <!-- Navbar Start -->
+      <div class="cv_header_menu">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_menus_wrapper">
+                <ul class="cv_menus">
+                  <li>
+                    <a href="index.html">Inicio</a>
+                  </li>
+                  <li>
+                    <a href="about.html">Sobre mí</a>
+                  </li>
+                  <li>
+                    <a class="active" href="portfolio.html">Mi trabajo</a>
+                  </li>
+                  <li>
+                    <a href="strength.html">Fortalezas</a>
+                  </li>
+                  <li>
+                    <a href="contact.html">Contacto</a>
+                  </li>
+                </ul>
+
+                <div class="cv_header_social">
+                  <h4>Sígueme</h4>
+                  <ul>
+                    <li>
+                      <a href="javascript:void(0);">
+                        <img src="assets/images/fb.svg" alt="Facebook" />
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="https://linkedin.com/in/david-gomez"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <img src="assets/images/in.svg" alt="LinkedIn" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="javascript:void(0);">
+                        <img src="assets/images/tw.svg" alt="Twitter" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="javascript:void(0);">
+                        <img src="assets/images/pi.svg" alt="Pinterest" />
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Navbar End -->
+
+      <!-- Portfolio Section Start -->
+      <div class="cv_portfolio_wrapper">
+        <div class="cv_container container-fluid">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_portfolio_heading">
+                <h2>Mi trabajo</h2>
+                <p>
+                  Selección de proyectos desarrollados en diseño visual,
+                  producción audiovisual, desarrollo web, e-commerce, branding,
+                  contenido publicitario y comunicación digital para marcas,
+                  profesionales y empresas.
+                </p>
+              </div>
+
+              <ul class="cv_port_tab">
+                <li>
+                  <a class="active" data-rel="tab-1" href="javascript:void(0)">
+                    Todos
+                  </a>
+                </li>
+                <li>
+                  <a data-rel="tab-2" href="javascript:void(0)">Branding</a>
+                </li>
+                <li>
+                  <a data-rel="tab-3" href="javascript:void(0)">
+                    Contenido digital
+                  </a>
+                </li>
+                <li>
+                  <a data-rel="tab-4" href="javascript:void(0)">
+                    Desarrollo web
+                  </a>
+                </li>
+                <li>
+                  <a data-rel="tab-5" href="javascript:void(0)">
+                    Audiovisual
+                  </a>
+                </li>
+              </ul>
+
+              <!-- Todos -->
+              <div class="cv_tab_pane active" id="tab-1" style="display: block">
+                <div class="portfolio_projects_grid">
+                  <!-- Proyecto 1 -->
+                  <a
+                    href="https://decalzados.cl/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/decalzados.jpg"
+                        alt="E-commerce de zapatos de pares únicos"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Branding
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Branding y contenido e-commerce</h4>
+                      <p>
+                        Diseño de logo, imágenes promocionales y piezas visuales
+                        para una tienda e-commerce de zapatos enfocada en la
+                        venta de pares únicos, destacando exclusividad, estilo y
+                        presentación de producto.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Proyecto comercial
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <!-- Proyecto 2 -->
+                  <a
+                    href="https://www.instagram.com/elisaludcl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/elisalud.jpeg"
+                        alt="Contenido publicitario para doctora especialista"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Contenido digital
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Contenido médico publicitario</h4>
+                      <p>
+                        Creación de imágenes, posts y videos publicitarios para
+                        una doctora especialista en Chile, orientados a
+                        fortalecer su marca profesional, comunicar sus servicios
+                        y mejorar su presencia digital.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Proyecto internacional
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <!-- Proyecto 3 -->
+                  <a
+                    href="https://a-biotic.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/abiotic.png"
+                        alt="Sitio web de A-BIOTIC S.A.S."
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Desarrollo web
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Desarrollo web corporativo</h4>
+                      <p>
+                        Desarrollo del sitio web de A-BIOTIC S.A.S., una empresa
+                        colombiana especializada en ingeniería, consultoría y
+                        gestión ambiental, con enfoque corporativo, informativo y
+                        profesional.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Sitio web empresarial
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <!-- Proyecto 4 -->
+                  <a
+                    href="https://drive.google.com/file/d/1uyoRFba76KRvkYdjJHSvSnmCbbFvZTV-/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/video-inversion.png"
+                        alt="Video educativo sobre inversión en bolsa"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Video educativo
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Video educativo financiero</h4>
+                      <p>
+                        Producción de video sobre educación económica, inversión
+                        en bolsa de valores y conceptos financieros, desarrollado
+                        para una audiencia inglesa con enfoque claro, didáctico y
+                        profesional.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Proyecto en inglés
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <!-- Proyecto 5 -->
+                  <a
+                    href="https://drive.google.com/file/d/1daLd5AZErABVI1OF4mdrOB5KWSKh_2RP/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/documental.png"
+                        alt="Documental detrás de cámaras de canción urbana"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Audiovisual
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Documental musical</h4>
+                      <p>
+                        Video documental del detrás de cámaras sobre cómo se creó
+                        y compuso una canción memorable del género urbano,
+                        mostrando el proceso creativo, la producción y la
+                        historia detrás del proyecto.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Producción audiovisual
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <!-- Proyecto 6 -->
+                  <a
+                    href="https://construccionesln.cl/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/construccionesln.jpg"
+                        alt="Branding y contenido para empresa constructora"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Branding
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Branding para constructora</h4>
+                      <p>
+                        Diseño de logos, iconos, imágenes y videos para una
+                        empresa constructora, utilizados en su página web y
+                        materiales digitales para fortalecer su identidad visual
+                        y presencia profesional.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Identidad visual y web
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Branding -->
+              <div class="cv_tab_pane" id="tab-2">
+                <div class="portfolio_projects_grid">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/decalzados.jpg"
+                        alt="E-commerce de zapatos de pares únicos"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">Branding</span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Branding y contenido e-commerce</h4>
+                      <p>
+                        Diseño de logo, imágenes promocionales y piezas visuales
+                        para una tienda e-commerce de zapatos enfocada en la
+                        venta de pares únicos.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Proyecto comercial
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/construccionesln.jpg"
+                        alt="Branding y contenido para empresa constructora"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">Branding</span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Branding para constructora</h4>
+                      <p>
+                        Diseño de logos, iconos, imágenes y videos para una
+                        empresa constructora, utilizados en página web y
+                        materiales digitales.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Identidad visual y web
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Contenido digital -->
+              <div class="cv_tab_pane" id="tab-3">
+                <div class="portfolio_projects_grid">
+                  <a
+                    href="https://www.instagram.com/elisaludcl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/elisalud.jpeg"
+                        alt="Contenido publicitario para doctora especialista"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Contenido digital
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Contenido médico publicitario</h4>
+                      <p>
+                        Creación de imágenes, posts y videos publicitarios para
+                        una doctora especialista en Chile.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Proyecto internacional
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://drive.google.com/file/d/1uyoRFba76KRvkYdjJHSvSnmCbbFvZTV-/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/video-inversion.png"
+                        alt="Video educativo sobre inversión en bolsa"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Video educativo
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Video educativo financiero</h4>
+                      <p>
+                        Producción de video sobre educación económica, inversión
+                        en bolsa de valores y conceptos financieros.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Proyecto en inglés
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Desarrollo web -->
+              <div class="cv_tab_pane" id="tab-4">
+                <div class="portfolio_projects_grid">
+                  <a
+                    href="https://a-biotic.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/abiotic.png"
+                        alt="Sitio web de A-BIOTIC S.A.S."
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Desarrollo web
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Desarrollo web corporativo</h4>
+                      <p>
+                        Desarrollo del sitio web de A-BIOTIC S.A.S., empresa
+                        colombiana especializada en ingeniería, consultoría y
+                        gestión ambiental.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Sitio web empresarial
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Audiovisual -->
+              <div class="cv_tab_pane" id="tab-5">
+                <div class="portfolio_projects_grid">
+                  <a
+                    href="https://drive.google.com/file/d/1daLd5AZErABVI1OF4mdrOB5KWSKh_2RP/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="portfolio_project_card"
+                  >
+                    <div class="portfolio_project_img">
+                      <img
+                        src="assets/images/documental.png"
+                        alt="Documental detrás de cámaras de canción urbana"
+                        class="img-fluid"
+                      />
+                      <span class="portfolio_project_badge">
+                        Audiovisual
+                      </span>
+                    </div>
+                    <div class="portfolio_project_content">
+                      <h4>Documental musical</h4>
+                      <p>
+                        Video documental del detrás de cámaras sobre cómo se creó
+                        y compuso una canción memorable del género urbano.
+                      </p>
+                      <div class="portfolio_project_meta">
+                        <span>
+                          <img src="assets/images/time.svg" alt="Fecha" />
+                          Producción audiovisual
+                        </span>
+                        <strong class="portfolio_project_arrow">Ver más</strong>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="cv_bottom_btn">
+                <a href="contact.html" class="cv_btn">Contactar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Portfolio Section End -->
+
+      <!-- Footer Section Start -->
+      <div class="cv_footer_wrapper">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_footer_text">
+                <p>
+                  Copyright © <span id="copyYear"></span> David Gómez. Todos los
+                  derechos reservados.
+                </p>
+                <p>
+                  Diseñado y desarrollado por ingyamir.10@gmail.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer Section End -->
+    </div>
+
+    <!--=== Optional JavaScript ===-->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/SmoothScroll.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.countTo.js"></script>
+    <script src="assets/js/ityped.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const tabLinks = document.querySelectorAll(".cv_port_tab a");
+        const tabPanes = document.querySelectorAll(".cv_tab_pane");
+
+        tabLinks.forEach(function (link) {
+          link.addEventListener("click", function (event) {
+            event.preventDefault();
+
+            const targetId = this.getAttribute("data-rel");
+
+            tabLinks.forEach(function (item) {
+              item.classList.remove("active");
+            });
+
+            tabPanes.forEach(function (pane) {
+              pane.classList.remove("active");
+              pane.style.display = "none";
+            });
+
+            this.classList.add("active");
+
+            const activePane = document.getElementById(targetId);
+
+            if (activePane) {
+              activePane.classList.add("active");
+              activePane.style.display = "block";
+            }
+          });
+        });
+
+        const copyYear = document.getElementById("copyYear");
+
+        if (copyYear) {
+          copyYear.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+    <!--=== Optional JavaScript ===-->
+  </body>
+</html>

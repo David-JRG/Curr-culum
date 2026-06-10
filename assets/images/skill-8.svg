@@ -1,0 +1,42 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="Icon">
+    <g id="BG" filter="url(#filter0_b_121_2027)">
+      <rect width="72" height="72" rx="10" fill="url(#paint0_linear_121_2027)" fill-opacity="0.3"/>
+      <rect x="0.5" y="0.5" width="71" height="71" rx="9.5" stroke="url(#paint1_linear_121_2027)"/>
+    </g>
+
+    <!-- TikTok icon -->
+    <g id="icon" transform="translate(12 12)">
+      <!-- fondo negro del icono -->
+      <rect x="0" y="0" width="48" height="48" rx="5.2" fill="#212121"/>
+
+      <!-- sombra rosa -->
+      <path d="M29.208 20.607C30.784 21.733 32.715 22.395 34.8 22.395V18.384C34.405 18.384 34.012 18.343 33.626 18.261V21.418C31.541 21.418 29.611 20.755 28.034 19.63V27.814C28.034 31.908 24.713 35.227 20.617 35.227C19.089 35.227 17.668 34.765 16.488 33.973C17.835 35.349 19.713 36.203 21.791 36.203C25.887 36.203 29.208 32.884 29.208 28.79V20.607ZM30.657 16.561C29.852 15.682 29.323 14.545 29.208 13.288V12.772H28.095C28.375 14.369 29.331 15.734 30.657 16.561ZM19.079 30.832C18.629 30.242 18.386 29.521 18.387 28.779C18.387 26.906 19.906 25.388 21.78 25.388C22.129 25.388 22.476 25.441 22.809 25.547V21.447C22.42 21.394 22.028 21.371 21.635 21.379V24.57C21.302 24.464 20.955 24.411 20.605 24.411C18.731 24.411 17.212 25.929 17.212 27.802C17.213 29.127 17.972 30.274 19.079 30.832Z" fill="#EC407A"/>
+
+      <!-- forma blanca principal -->
+      <path d="M28.034 19.63C29.61 20.756 31.541 21.418 33.626 21.418V18.261C32.462 18.013 31.432 17.405 30.657 16.56C29.331 15.733 28.376 14.369 28.096 12.772H25.173V28.79C25.166 30.657 23.65 32.169 21.78 32.169C20.678 32.169 19.699 31.644 19.079 30.831C17.972 30.273 17.213 29.126 17.213 27.802C17.213 25.929 18.732 24.411 20.606 24.411C20.965 24.411 21.311 24.467 21.636 24.57V21.38C17.612 21.463 14.376 24.749 14.376 28.791C14.376 30.809 15.182 32.638 16.49 33.974C17.67 34.766 19.091 35.228 20.619 35.228C24.715 35.228 28.036 31.909 28.036 27.815L28.034 19.63Z" fill="#FFFFFF"/>
+
+      <!-- sombra azul -->
+      <path d="M33.626 18.262V17.408C32.576 17.41 31.548 17.116 30.657 16.56C31.445 17.423 32.483 18.018 33.626 18.262ZM28.095 12.772C28.068 12.619 28.048 12.466 28.034 12.311V11.795H23.998V27.814C23.992 29.681 22.475 31.193 20.605 31.193C20.056 31.193 19.538 31.063 19.079 30.831C19.699 31.644 20.678 32.169 21.78 32.169C23.65 32.169 25.166 30.657 25.173 28.79V12.772H28.095ZM21.635 21.38V20.471C21.298 20.425 20.958 20.402 20.617 20.402C16.52 20.402 13.2 23.721 13.2 27.815C13.2 30.382 14.505 32.644 16.488 33.974C15.18 32.638 14.374 30.809 14.374 28.791C14.374 24.749 17.611 21.463 21.635 21.38Z" fill="#81D4FA"/>
+    </g>
+  </g>
+
+  <defs>
+    <filter id="filter0_b_121_2027" x="-7" y="-7" width="86" height="86" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="3.5"/>
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_121_2027"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_121_2027" result="shape"/>
+    </filter>
+
+    <linearGradient id="paint0_linear_121_2027" x1="36" y1="0" x2="36" y2="68.7059" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.47"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <linearGradient id="paint1_linear_121_2027" x1="36" y1="0" x2="36" y2="68.7059" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+</svg>

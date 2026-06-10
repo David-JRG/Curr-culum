@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="es">
+  <!-- Begin Head -->
+  <head>
+    <!--=== Required meta tags ===-->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!--=== custom css ===-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.css" />
+    <link
+      rel="shortcut icon"
+      type="image/ico"
+      href="assets/images/favicon.png"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <!--=== custom css ===-->
+
+    <title>Contacto | David Gómez</title>
+  </head>
+
+  <body>
+    <div class="cv_main_wrapper">
+      <!-- Loader Start -->
+      <!-- <div class="loader">
+        <div class="spinner">
+          <img
+            src="assets/images/loader.gif"
+            alt="Cargando"
+            class="img-fluid"
+          />
+        </div>
+      </div> -->
+      <!-- Loader End -->
+
+      <!-- CSS PRELOADER PARA IMÁGENES -->
+      <!-- Page Preloader Start -->
+      <div id="pagePreloader" class="page_preloader">
+        <div class="page_preloader_content">
+          <div class="page_preloader_ring"></div>
+
+          <div class="page_preloader_logo">
+            <img src="assets/images/logo-d.png" alt="Logo David Gómez" />
+          </div>
+
+          <p>Cargando portafolio...</p>
+        </div>
+      </div>
+      <!-- Page Preloader End -->
+
+      <style>
+        body.is-loading {
+          overflow: hidden;
+        }
+
+        body.is-loading .cv_main_wrapper {
+          opacity: 0;
+          visibility: hidden;
+        }
+
+        body.page-loaded .cv_main_wrapper {
+          opacity: 1;
+          visibility: visible;
+          transition:
+            opacity 0.6s ease,
+            visibility 0.6s ease;
+        }
+
+        .page_preloader {
+          position: fixed;
+          inset: 0;
+          z-index: 999999;
+          width: 100%;
+          height: 100vh;
+          background: #000000;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition:
+            opacity 0.6s ease,
+            visibility 0.6s ease;
+        }
+
+        .page_preloader::before {
+          content: "";
+          position: absolute;
+          width: 420px;
+          height: 420px;
+          border-radius: 50%;
+          background: radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.13) 0%,
+            rgba(255, 255, 255, 0.04) 35%,
+            rgba(255, 255, 255, 0) 70%
+          );
+          animation: preloaderGlow 2s ease-in-out infinite;
+        }
+
+        .page_preloader.hide {
+          opacity: 0;
+          visibility: hidden;
+          pointer-events: none;
+        }
+
+        .page_preloader_content {
+          position: relative;
+          z-index: 2;
+          width: 190px;
+          height: 190px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+          animation: preloaderEntry 0.8s ease forwards;
+        }
+
+        .page_preloader_ring {
+          position: absolute;
+          width: 170px;
+          height: 170px;
+          border-radius: 50%;
+          border: 2px solid rgba(255, 255, 255, 0.12);
+          border-top-color: #ffffff;
+          border-right-color: rgba(255, 255, 255, 0.55);
+          animation: preloaderSpin 1s linear infinite;
+        }
+
+        .page_preloader_ring::before {
+          content: "";
+          position: absolute;
+          inset: 13px;
+          border-radius: 50%;
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          border-bottom-color: #ffffff;
+          animation: preloaderSpinReverse 1.4s linear infinite;
+        }
+
+        .page_preloader_logo {
+          width: 92px;
+          height: 92px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          animation: logoPulse 1.35s ease-in-out infinite;
+        }
+
+        .page_preloader_logo img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+          display: block;
+          filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.35));
+        }
+
+        .page_preloader_content p {
+          position: absolute;
+          bottom: -35px;
+          margin: 0;
+          color: rgba(255, 255, 255, 0.72);
+          font-size: 13px;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          white-space: nowrap;
+          animation: textBlink 1.4s ease-in-out infinite;
+        }
+
+        @keyframes preloaderSpin {
+          from {
+            transform: rotate(0deg);
+          }
+
+          to {
+            transform: rotate(360deg);
+          }
+        }
+
+        @keyframes preloaderSpinReverse {
+          from {
+            transform: rotate(360deg);
+          }
+
+          to {
+            transform: rotate(0deg);
+          }
+        }
+
+        @keyframes logoPulse {
+          0%,
+          100% {
+            transform: scale(1);
+            opacity: 0.86;
+          }
+
+          50% {
+            transform: scale(1.1);
+            opacity: 1;
+          }
+        }
+
+        @keyframes preloaderGlow {
+          0%,
+          100% {
+            transform: scale(0.9);
+            opacity: 0.55;
+          }
+
+          50% {
+            transform: scale(1.1);
+            opacity: 1;
+          }
+        }
+
+        @keyframes preloaderEntry {
+          from {
+            transform: translateY(18px) scale(0.92);
+            opacity: 0;
+          }
+
+          to {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+          }
+        }
+
+        @keyframes textBlink {
+          0%,
+          100% {
+            opacity: 0.45;
+          }
+
+          50% {
+            opacity: 1;
+          }
+        }
+      </style>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const preloader = document.getElementById("pagePreloader");
+
+          setTimeout(function () {
+            document.body.classList.remove("is-loading");
+            document.body.classList.add("page-loaded");
+
+            if (preloader) {
+              preloader.classList.add("hide");
+
+              setTimeout(function () {
+                preloader.remove();
+              }, 600);
+            }
+          }, 1000);
+        });
+      </script>
+
+      <!-- Bottom To Top Start -->
+      <div class="cv_top_icon">
+        <a id="button">
+          <img
+            src="assets/images/gototop.svg"
+            class="img-fluid"
+            alt="Volver arriba"
+          />
+        </a>
+      </div>
+      <!-- Bottom To Top End -->
+
+      <!-- Header Section Start -->
+      <div class="cv_header_wrapper">
+        <div class="cv_container container-fluid">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_navbar">
+                <div class="cv_logo">
+                  <a href="index.html">
+                    <img
+                      src="assets/images/logo.png"
+                      class="img-fluid"
+                      alt="Logo Portafolio"
+                    />
+                  </a>
+                </div>
+
+                <a href="javascript:void(0);" class="cv_toggle_btn">
+                  <svg class="ham hamRotate ham7" viewBox="0 0 100 100">
+                    <path
+                      class="line top"
+                      d="m 70,33 h -40 c 0,0 -6,1.368796 -6,8.5 0,7.131204 6,8.5013 6,8.5013 l 20,-0.0013"
+                    ></path>
+                    <path class="line middle" d="m 70,50 h -40"></path>
+                    <path
+                      class="line bottom"
+                      d="m 69.575405,67.073826 h -40 c -5.592752,0 -6.873604,-9.348582 1.371031,-9.348582 8.244634,0 19.053564,21.797129 19.053564,12.274756 l 0,-40"
+                    ></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Header Section End -->
+
+      <!-- Navbar Start -->
+      <div class="cv_header_menu">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_menus_wrapper">
+                <ul class="cv_menus">
+                  <li>
+                    <a href="index.html">Inicio</a>
+                  </li>
+                  <li>
+                    <a href="about.html">Sobre mí</a>
+                  </li>
+                  <li>
+                    <a href="portfolio.html">Mi trabajo</a>
+                  </li>
+                  <li>
+                    <a href="strength.html">Fortalezas</a>
+                  </li>
+                  <li>
+                    <a class="active" href="contact.html">Contacto</a>
+                  </li>
+                </ul>
+
+                <div class="cv_header_social">
+                  <h4>Sígueme</h4>
+                  <ul>
+                    <li>
+                      <a href="javascript:void(0);">
+                        <img src="assets/images/fb.svg" alt="Facebook" />
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="https://linkedin.com/in/david-gomez"
+                        target="_blank"
+                      >
+                        <img src="assets/images/in.svg" alt="LinkedIn" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="javascript:void(0);">
+                        <img src="assets/images/tw.svg" alt="Twitter" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="javascript:void(0);">
+                        <img src="assets/images/pi.svg" alt="Pinterest" />
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Navbar End -->
+
+      <!-- Map Section Start -->
+      <div class="cv_map_wrapper">
+        <div class="cv_container container-fluid">
+          <div class="row align-items-center">
+            <div class="col-xl-8">
+              <div class="cv_map_content">
+                <iframe
+                  src="https://www.google.com/maps?q=Barranquilla%2C%20Atl%C3%A1ntico%2C%20Colombia&output=embed"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+            </div>
+
+            <div class="col-xl-4">
+              <div class="cv_map_info">
+                <div class="cv_map_heading">
+                  <h2>Hablemos</h2>
+                  <p>
+                    Estoy disponible para proyectos relacionados con producción
+                    audiovisual, desarrollo multimedia, diseño UI/UX, edición de
+                    video, modelado 3D, Unity y marketing digital. Puedes
+                    contactarme desde Barranquilla, Atlántico, o escribirme
+                    directamente por WhatsApp.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Map Section End -->
+
+      <!-- Address Section Start -->
+      <section class="cv_address_wrapper">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-4 col-md-6">
+              <div class="cv_address_box">
+                <div class="cv_address_icon">
+                  <img src="assets/images/add-1.svg" alt="Teléfono" />
+                </div>
+                <div class="cv_address_text">
+                  <h5>Teléfono</h5>
+                  <a href="tel:+573006405486">+57 300 640 5486</a>
+                  <a href="https://wa.me/573006405486" target="_blank"
+                    >Enviar mensaje por WhatsApp</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="cv_address_box">
+                <div class="cv_address_icon">
+                  <img src="assets/images/add-2.svg" alt="Correo electrónico" />
+                </div>
+                <div class="cv_address_text">
+                  <h5>Correo</h5>
+                  <a href="mailto:dabidjunior.deavila@gmail.com"
+                    >dabidjunior.deavila@gmail.com</a
+                  >
+                  <a href="https://linkedin.com/in/david-gomez" target="_blank"
+                    >linkedin.com/in/david-gomez</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="cv_address_box">
+                <div class="cv_address_icon">
+                  <img src="assets/images/add-3.svg" alt="Ubicación" />
+                </div>
+                <div class="cv_address_text">
+                  <h5>Ubicación</h5>
+                  <a href="javascript:void(0);"
+                    >Barranquilla, Atlántico, Colombia</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Address Section End -->
+
+      <!-- Form Section Start -->
+      <section class="cv_form_wrapper">
+        <form class="cv_contact_form" id="whatsappForm">
+          <div class="cv_container container-fluid">
+            <div class="row align-items-center">
+              <div class="col-xl-4">
+                <div class="cv_client_heading">
+                  <h2>Contáctame</h2>
+                  <p>
+                    Completa el formulario y tu mensaje se abrirá
+                    automáticamente en WhatsApp para enviarlo de forma rápida y
+                    directa.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-xl-8">
+                <div class="row">
+                  <div class="col-md-6">
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      placeholder="Tu nombre"
+                      autocomplete="off"
+                      required
+                    />
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="Tu correo electrónico"
+                      autocomplete="off"
+                      required
+                    />
+                    <input
+                      type="text"
+                      id="subject"
+                      name="subject"
+                      placeholder="Asunto"
+                      autocomplete="off"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <textarea
+                      id="message"
+                      name="message"
+                      placeholder="Escribe tu mensaje"
+                      required
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="cv_contact_btn">
+                  <button type="submit" class="cv_btn">Enviar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+      <!-- Form Section End -->
+
+      <!-- Footer Section Start -->
+      <div class="cv_footer_wrapper">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="cv_footer_text">
+                <p>
+                  Copyright © <span id="copyYear"></span> David Gómez. Todos los
+                  derechos reservados.
+                </p>
+                <p>
+                  Diseñado y desarrollado por ingyamir.10@gmail.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer Section End -->
+    </div>
+
+    <!--=== Optional JavaScript ===-->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/SmoothScroll.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.countTo.js"></script>
+    <script src="assets/js/ityped.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+
+    <script>
+      document
+        .getElementById("whatsappForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          const nombre = document.getElementById("name").value.trim();
+          const correo = document.getElementById("email").value.trim();
+          const asunto = document.getElementById("subject").value.trim();
+          const mensaje = document.getElementById("message").value.trim();
+
+          const numeroWhatsApp = "573006405486";
+
+          const texto =
+            `Hola David, quiero contactarte desde tu portafolio.%0A%0A` +
+            `Nombre: ${encodeURIComponent(nombre)}%0A` +
+            `Correo: ${encodeURIComponent(correo)}%0A` +
+            `Asunto: ${encodeURIComponent(asunto)}%0A` +
+            `Mensaje: ${encodeURIComponent(mensaje)}`;
+
+          const url = `https://wa.me/${numeroWhatsApp}?text=${texto}`;
+
+          window.open(url, "_blank");
+        });
+    </script>
+    <!--=== Optional JavaScript ===-->
+  </body>
+</html>
